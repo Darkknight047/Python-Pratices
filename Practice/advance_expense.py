@@ -6,7 +6,7 @@ total_amount = 0
 
 for i in range(num_of_expenses):
     name = input("Enter the Name: ") 
-    amount = int(input("Enter the amount: "))
+    amount = float(input("Enter the amount: "))
     expenses[name] = amount
     total_amount += amount
 
@@ -14,6 +14,6 @@ for i in range(num_of_expenses):
 print("---- Printing your Expense List ----")
 
 for name, amount in expenses.items():
-    print(f"{name}: {amount}")
+    print(f"{name}: {round(amount,2)}")
 
-print(f"Your total amount is : {total_amount}")
+print(f"Your total amount is : {round(total_amount,2)}")
